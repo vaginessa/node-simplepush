@@ -16,7 +16,7 @@
   "author": "Zach Carter",
   "license": "APL 2.0",
   "dependencies": {
-    "convict": "0.3.2",
+    "convict": "6.2.5",
     "uuid": "1.4.1",
     "websocket": "1.0.8",
     "async": "0.2.7",
