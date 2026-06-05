@@ -17,7 +17,7 @@
   "license": "APL 2.0",
   "dependencies": {
     "convict": "0.3.2",
-    "uuid": "1.4.1",
+    "uuid": "14.0.0",
     "websocket": "1.0.8",
     "async": "0.2.7",
     "redis": "0.8.3",
